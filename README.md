@@ -1,5 +1,5 @@
 # 💫 About Me:
-DevOps Engineer | 3.5+ years | AWS | Kubernetes | Terraform | Docker | GitLab CI/CD | Jenkins | Ansible | Prometheus | AWS Certified Solutions Architect Associate | shahuharsh22@gmail.com | linkedin.com/in/harshshahu
+DevOps Engineer | 3.5+ years | AWS | Kubernetes | Terraform | Docker | GitLab CI/CD | Jenkins | Ansible | Prometheus | AWS Certified Solutions Architect Associate | shahuharsh22@gmail.com
 
 
 ## 🌐 Socials:
